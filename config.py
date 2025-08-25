@@ -1,0 +1,10 @@
+import os
+
+COS_ENDPOINT = os.getenv("COS_ENDPOINT")
+COS_BUCKET = os.getenv("COS_BUCKET")
+COS_HMAC_KEY_ID = os.getenv("COS_HMAC_KEY_ID")
+COS_HMAC_SECRET = os.getenv("COS_HMAC_SECRET")
+
+ASSISTANT_APIKEY = os.getenv("ASSISTANT_APIKEY")
+ASSISTANT_URL = os.getenv("ASSISTANT_URL")
+ASSISTANT_ID = os.getenv("ASSISTANT_ID")
